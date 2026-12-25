@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_mfrc522":"0.1.0-dev"},"files":{"unit/rfid.mpy":{"sha256":"70bfda1b5618eec7159c63d37f5f636b7be4c157317d78ce4bb6a1c1056bcb20","size":870}},"id":"unit_rfid","imports":["unit.rfid"],"name":"unit_rfid","schema":1,"title":"RFID Unit","type":"module","version":"0.1.0-dev"}

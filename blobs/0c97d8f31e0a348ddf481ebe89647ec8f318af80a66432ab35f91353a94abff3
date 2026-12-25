@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/uwb.mpy":{"sha256":"6478c6e734c35b75f2045f17d4789a70a6ba60e3c45819aa25d012e46ba2b587","size":2853}},"id":"unit_uwb","imports":["unit.uwb"],"name":"unit_uwb","schema":1,"title":"UWB Unit","type":"module","version":"0.1.0-dev"}

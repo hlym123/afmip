@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_bmp280":"0.1.0-dev","driver_dht12":"0.1.0-dev"},"files":{"unit/env_i.mpy":{"sha256":"539c639cc0a4cb6e6123482769338f8e94309587df81e9054b719f273f828568","size":590}},"id":"unit_env_i","imports":["unit.env_i"],"name":"unit_env_i","schema":1,"title":"ENV-I Unit","type":"module","version":"0.1.0-dev"}

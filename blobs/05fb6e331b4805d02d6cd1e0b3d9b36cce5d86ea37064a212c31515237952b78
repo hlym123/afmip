@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/ncir2.mpy":{"sha256":"64d1a1298da4ec0b75d34c4e9c71daca0602bdf0f6c12487b186400dcf6b005d","size":2889}},"id":"unit_ncir2","imports":["unit.ncir2"],"name":"unit_ncir2","schema":1,"title":"NCIR2 Unit","type":"module","version":"0.1.0-dev"}

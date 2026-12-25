@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","dependencies":{"driver_soft_timer":"0.1.0-dev"},"files":{"driver/haptic.mpy":{"sha256":"d9f5b63d3db7860d5635ffbbf462cb707598174f34ae864fdd17c1817125f6d5","size":602}},"id":"driver_haptic","imports":["driver.haptic"],"name":"driver_haptic","schema":1,"title":"HAPTIC Driver","type":"module","version":"0.1.0-dev"}

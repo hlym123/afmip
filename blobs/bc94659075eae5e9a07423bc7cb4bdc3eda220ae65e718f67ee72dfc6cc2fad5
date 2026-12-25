@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/dac2.mpy":{"sha256":"561dc1402de400d522dd021b607442c8c44fcd36d1249b7974c0c5ad3e2f4fd3","size":918}},"id":"unit_dac2","imports":["unit.dac2"],"name":"unit_dac2","schema":1,"title":"DAC2 Unit","type":"module","version":"0.1.0-dev"}

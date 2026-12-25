@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/asr650x.mpy":{"sha256":"b5ea2f7c8065f46bd147a29858180cfd97ed6ad71b87fc5a05e2299fc5e47518","size":4368}},"id":"driver_asr650x","imports":["driver.asr650x"],"name":"driver_asr650x","schema":1,"title":"ASR650X Driver","type":"module","version":"0.1.0-dev"}

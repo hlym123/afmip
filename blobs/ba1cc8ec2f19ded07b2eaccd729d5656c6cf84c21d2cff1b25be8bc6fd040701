@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_ina226":"0.1.0-dev"},"files":{"unit/ina226.mpy":{"sha256":"ee3dcdf1ebb4571d6cdd8124b53b1ac84521d9fc8eccf47ff6f37bba3fef257e","size":523}},"id":"unit_ina226","imports":["unit.ina226"],"name":"unit_ina226","schema":1,"title":"INA226 Unit","type":"module","version":"0.1.0-dev"}

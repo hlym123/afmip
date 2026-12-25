@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_asr650x":"0.1.0-dev"},"files":{"unit/lorawan.mpy":{"sha256":"20ebe700904de006f5cdae261d981278e9171b14610524dcc527966f73d0d3f2","size":451}},"id":"unit_lorawan","imports":["unit.lorawan"],"name":"unit_lorawan","schema":1,"title":"LoRaWAN Unit","type":"module","version":"0.1.0-dev"}

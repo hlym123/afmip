@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_sgp30":"0.1.0-dev"},"files":{"unit/tvoc.mpy":{"sha256":"b758e553eb115f8cf33aca9a71b1c5125e8f0d3f7e47737c7dbb39572748c33b","size":568}},"id":"unit_tvoc","imports":["unit.tvoc"],"name":"unit_tvoc","schema":1,"title":"TVOC Unit","type":"module","version":"0.1.0-dev"}

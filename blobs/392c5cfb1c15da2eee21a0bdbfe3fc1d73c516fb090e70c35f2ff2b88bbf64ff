@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/timezone.mpy":{"sha256":"ab92020bcc2af609579cebf00e78a4941c9d8856bdcdc36c554502a902d30434","size":1322}},"id":"driver_timezone","imports":["driver.timezone"],"name":"driver_timezone","schema":1,"title":"TIMEZONE Driver","type":"module","version":"0.1.0-dev"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/extio2.mpy":{"sha256":"927f255acbbbc80a1a5d836baa63f80b9ed78960b83dcfb158bd812d7e51f0e9","size":2321}},"id":"unit_extio2","imports":["unit.extio2"],"name":"unit_extio2","schema":1,"title":"EXTIO2 Unit","type":"module","version":"0.1.0-dev"}

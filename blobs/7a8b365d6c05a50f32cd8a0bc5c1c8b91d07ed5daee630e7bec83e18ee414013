@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/mcp4725.mpy":{"sha256":"12a19bae7354a014ec2a96bd4cf3962533bc8998592e29e9dd4dea073fa0433b","size":1116}},"id":"driver_mcp4725","imports":["driver.mcp4725"],"name":"driver_mcp4725","schema":1,"title":"MCP4725 Driver","type":"module","version":"0.1.0-dev"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/mlx90640.mpy":{"sha256":"e67d401908e460561eec586ae8415861f38ea346d164cde7164a33e9a06a2e16","size":8879}},"id":"driver_mlx90640","imports":["driver.mlx90640"],"name":"driver_mlx90640","schema":1,"title":"MLX90640 Driver","type":"module","version":"1.0.0"}

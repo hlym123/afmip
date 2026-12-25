@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_ir":"0.1.0-dev"},"files":{"unit/ir.mpy":{"sha256":"46753d659b195b2e1cb8db2f14a3a022613ecfc5c97db4f9c657403e30390385","size":586}},"id":"unit_ir","imports":["unit.ir"],"name":"unit_ir","schema":1,"title":"IR Unit","type":"module","version":"0.1.0-dev"}

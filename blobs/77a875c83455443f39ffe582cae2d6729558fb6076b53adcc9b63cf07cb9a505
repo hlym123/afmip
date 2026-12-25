@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/ain4_20ma.mpy":{"sha256":"42cb27a3bce0678635e63b039f7a280c1ee4c2189b77b004d1747ceeded23b60","size":1009}},"id":"unit_ain4_20ma","imports":["unit.ain4_20ma"],"name":"unit_ain4_20ma","schema":1,"title":"AIN4_20MA Unit","type":"module","version":"0.1.0-dev"}

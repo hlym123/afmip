@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_bmm350":"0.1.0-dev"},"files":{"unit/bmm350.mpy":{"sha256":"626604bad8dc77a97b55db11870db83c0abc6ff4c8738274e3bef4897990af6c","size":3493}},"id":"unit_bmm350","imports":["unit.bmm350"],"name":"unit_bmm350","schema":1,"title":"BMM350 Unit","type":"module","version":"0.1.0-dev"}

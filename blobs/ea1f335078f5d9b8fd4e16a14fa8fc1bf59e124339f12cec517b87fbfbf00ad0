@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/ultrasonic_i2c.mpy":{"sha256":"f514e049edd8c4cdb9d1afabf5ed471490c73977ba36de35f8442ac53c31683e","size":553}},"id":"unit_ultrasonic_i2c","imports":["unit.ultrasonic_i2c"],"name":"unit_ultrasonic_i2c","schema":1,"title":"UltrasoundI2C Unit","type":"module","version":"0.1.0-dev"}

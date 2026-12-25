@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/adxl34x.mpy":{"sha256":"4ace709863c38b68f32ac7f49e01c75fd0c9bd76b777268f57a34aed3e2aa802","size":2584}},"id":"driver_adxl34x","imports":["driver.adxl34x"],"name":"driver_adxl34x","schema":1,"title":"ADXL34X Driver","type":"module","version":"0.1.0-dev"}

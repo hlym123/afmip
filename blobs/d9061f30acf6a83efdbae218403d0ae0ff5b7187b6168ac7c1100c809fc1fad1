@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_sam2695":"0.1.0-dev"},"files":{"unit/midi.mpy":{"sha256":"f1764613ef7316e1fea602c1acb193587fa39711b60a0feec55d4001acdee49e","size":4206}},"id":"unit_midi","imports":["unit.midi"],"name":"unit_midi","schema":1,"title":"MIDI Unit","type":"module","version":"0.1.0-dev"}

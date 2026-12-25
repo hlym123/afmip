@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/ac_measure.mpy":{"sha256":"49a14d692d238438def1d0df838a2998a4f6350e8678aa0216375bb642ae000d","size":2489}},"id":"unit_ac_measure","imports":["unit.ac_measure"],"name":"unit_ac_measure","schema":1,"title":"ACMeasure Unit","type":"module","version":"0.1.0-dev"}

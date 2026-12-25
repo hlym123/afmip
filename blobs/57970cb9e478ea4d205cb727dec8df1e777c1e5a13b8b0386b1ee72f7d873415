@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_nfc":"0.1.0-dev"},"files":{"unit/nfc.mpy":{"sha256":"f1aa85c33192aa7814cf55f65ff4f7b71feefcdc1423e7be83c2caf2406b8058","size":179}},"id":"unit_nfc","imports":["unit.nfc"],"name":"unit_nfc","schema":1,"title":"NFC Unit","type":"module","version":"0.1.0-dev"}

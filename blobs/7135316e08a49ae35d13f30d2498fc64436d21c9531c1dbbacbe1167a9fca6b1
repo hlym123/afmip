@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/checksum.mpy":{"sha256":"5461360fb54a85ca6895c5164c81d5ba136684400af8167ecbe396a0c5dba13d","size":158}},"id":"driver_checksum","imports":["driver.checksum"],"name":"driver_checksum","schema":1,"title":"CHECKSUM Driver","type":"module","version":"0.1.0-dev"}

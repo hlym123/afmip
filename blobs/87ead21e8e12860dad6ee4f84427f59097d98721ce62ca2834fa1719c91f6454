@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_simcom":"0.1.0-dev"},"files":{"unit/catm_gnss.mpy":{"sha256":"0acfba4363ed2d4218bd694a024e013f7804558b11de67ab43743331a91daeaf","size":654}},"id":"unit_catm_gnss","imports":["unit.catm_gnss"],"name":"unit_catm_gnss","schema":1,"title":"CATMGNSS Unit","type":"module","version":"0.1.0-dev"}

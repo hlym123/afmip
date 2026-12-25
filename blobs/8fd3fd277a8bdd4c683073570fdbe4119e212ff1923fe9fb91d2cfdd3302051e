@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_neopixel":"0.1.0-dev"},"files":{"unit/puzzle.mpy":{"sha256":"da69ead60bbf6c8b305deb5453b4a45ebbcd2871ffc3e740a8ab30e0ff0e9455","size":1476}},"id":"unit_puzzle","imports":["unit.puzzle"],"name":"unit_puzzle","schema":1,"title":"Puzzle Unit","type":"module","version":"0.1.0-dev"}

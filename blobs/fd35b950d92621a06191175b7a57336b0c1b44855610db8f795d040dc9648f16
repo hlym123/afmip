@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/qmp6988.mpy":{"sha256":"7dbdf029e889c16adf96fee704dd0b4a0349478a35cd32ae69d33bc4268bdc98","size":2831}},"id":"driver_qmp6988","imports":["driver.qmp6988"],"name":"driver_qmp6988","schema":1,"title":"QMP6988 Driver","type":"module","version":"1.0.0"}

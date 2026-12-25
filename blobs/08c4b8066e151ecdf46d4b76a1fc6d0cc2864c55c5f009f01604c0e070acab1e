@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","description":"","files":{"unit/fingerprint2.mpy":{"sha256":"f9ddc870d904e8ba2df479474f4849c423930b1c6bf6d293d3e860dcba178d65","size":6245}},"id":"unit_fingerprint2","imports":["unit.fingerprint2"],"name":"unit_fingerprint2","schema":1,"title":"Fingerprint2 Unit","type":"module","version":"1.2.1"}

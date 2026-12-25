@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_jrd4035":"0.1.0-dev"},"files":{"unit/uhf_rfid.mpy":{"sha256":"bb1654ea407f9180edf4684dd4ebd7058aa6e0a40631af82d391b997a4452874","size":1719}},"id":"unit_uhf_rfid","imports":["unit.uhf_rfid"],"name":"unit_uhf_rfid","schema":1,"title":"UHFRFID Unit","type":"module","version":"0.1.0-dev"}

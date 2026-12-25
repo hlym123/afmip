@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/complementary.mpy":{"sha256":"bd2a04377d5e641649d61c870e49a5c139ac7c0bf4136fa0c646cd534f71b519","size":2104}},"id":"driver_complementary","imports":["driver.complementary"],"name":"driver_complementary","schema":1,"title":"COMPLEMENTARY Driver","type":"module","version":"0.1.0-dev"}

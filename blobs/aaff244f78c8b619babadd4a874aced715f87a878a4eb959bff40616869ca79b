@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/mqtt.mpy":{"sha256":"0906a55ea145c08ad0b37ee05922ce2e315f458cd7f196033e02e89d14fe3e39","size":4101}},"id":"unit_mqtt","imports":["unit.mqtt"],"name":"unit_mqtt","schema":1,"title":"MQTT Unit","type":"module","version":"0.1.0-dev"}

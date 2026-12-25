@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/mpu6886.mpy":{"sha256":"3426d4fca4d545678b89a5f477c8b4b337d57260a79d61892df6d23dc91675c7","size":1952}},"id":"driver_mpu6886","imports":["driver.mpu6886"],"name":"driver_mpu6886","schema":1,"title":"MPU6886 Driver","type":"module","version":"0.1.0-dev"}

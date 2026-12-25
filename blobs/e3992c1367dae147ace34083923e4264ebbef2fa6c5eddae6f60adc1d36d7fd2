@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"atom","description":"","files":{"atom/qrcode2_base.mpy":{"sha256":"b05ff000dd4a115ff6beb11a1b51945d8ab8025db19da5cdb426e179c6dd5220","size":7316}},"id":"atom_qrcode2_base","imports":["atom.qrcode2_base"],"name":"atom_qrcode2_base","schema":1,"title":"Atomic QRCode2 Base","type":"module","version":"1.0.2"}

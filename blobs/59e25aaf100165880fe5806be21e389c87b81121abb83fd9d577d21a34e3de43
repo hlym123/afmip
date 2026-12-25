@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"unit_limit":"0.1.0-dev"},"files":{"unit/op.mpy":{"sha256":"a7ec6d273eb81211f6eecdfee74b2be650786573a3a2c6ac9d525f990bfefce3","size":162}},"id":"unit_op","imports":["unit.op"],"name":"unit_op","schema":1,"title":"OP Unit","type":"module","version":"0.1.0-dev"}

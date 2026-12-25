@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/sths34pf80.mpy":{"sha256":"1349b3be348234a98ed94feee8cc29b776879e07afabd898db773bec37fa24b7","size":9187}},"id":"driver_sths34pf80","imports":["driver.sths34pf80"],"name":"driver_sths34pf80","schema":1,"title":"STHS34PF80 Driver","type":"module","version":"0.1.0-dev"}

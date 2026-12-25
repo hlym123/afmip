@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/pir.mpy":{"sha256":"fc270f55d0b736212eb6a3705930e6638a214ee8d9eed79fe30607c455ec9013","size":641}},"id":"unit_pir","imports":["unit.pir"],"name":"unit_pir","schema":1,"title":"PIR Unit","type":"module","version":"0.1.0-dev"}

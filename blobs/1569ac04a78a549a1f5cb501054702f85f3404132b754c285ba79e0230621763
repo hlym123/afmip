@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/flash_light.mpy":{"sha256":"e302b74d5d8ff8406f444f88d3250e8076ae324c2607279f3b6015658f06f090","size":711}},"id":"unit_flash_light","imports":["unit.flash_light"],"name":"unit_flash_light","schema":1,"title":"FlashLight Unit","type":"module","version":"0.1.0-dev"}

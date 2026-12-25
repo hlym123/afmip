@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/scales.mpy":{"sha256":"768c94cde2d68cf4fe9ea66604416be2aa96a87fad07ad6630817141a5cdc1c5","size":1748}},"id":"unit_scales","imports":["unit.scales"],"name":"unit_scales","schema":1,"title":"Scales Unit","type":"module","version":"0.1.0-dev"}

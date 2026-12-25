@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/bldc_driver.mpy":{"sha256":"cd7573deb9b233de2f27c4adc3bf08a70c1d3e3965cde3c720f1d2056cb9c419","size":2510}},"id":"unit_bldc_driver","imports":["unit.bldc_driver"],"name":"unit_bldc_driver","schema":1,"title":"BLDCDriver Unit","type":"module","version":"0.1.0-dev"}

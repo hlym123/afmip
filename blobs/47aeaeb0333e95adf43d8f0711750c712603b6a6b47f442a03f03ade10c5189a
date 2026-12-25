@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/joystick2.mpy":{"sha256":"6ee19cc562cf238537c07928ab88dbb08c96163469dd9b1e49c9547c3752f66d","size":2384}},"id":"unit_joystick2","imports":["unit.joystick2"],"name":"unit_joystick2","schema":1,"title":"Joystick2 Unit","type":"module","version":"0.1.0-dev"}

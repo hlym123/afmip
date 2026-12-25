@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/hbridge.mpy":{"sha256":"26d0c4fa69c0205dc2acf4c4fa63700d034761df46832f7baef977ec5e232e65","size":1544}},"id":"unit_hbridge","imports":["unit.hbridge"],"name":"unit_hbridge","schema":1,"title":"Hbridge Unit","type":"module","version":"0.1.0-dev"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_mlx90640":">=1.0.0,<2.0.0"},"files":{"unit/thermal.mpy":{"sha256":"d93bb375e563bc065ac55f1b3a9595be595d0eda27904c47fabfb80b15b9e25e","size":872}},"id":"unit_thermal","imports":["unit.thermal"],"name":"unit_thermal","schema":1,"title":"Thermal Unit","type":"module","version":"0.1.0-dev"}

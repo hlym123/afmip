@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/kmeter_iso.mpy":{"sha256":"d14921b41300b3d201fedfb8a97a82242fdb169a292ad082287a3c335c0f898a","size":1352}},"id":"unit_kmeter_iso","imports":["unit.kmeter_iso"],"name":"unit_kmeter_iso","schema":1,"title":"KMeterISO Unit","type":"module","version":"0.1.0-dev"}

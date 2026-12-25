@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/mlx90614.mpy":{"sha256":"ee40a9bbf856554952135aaeb8fec606e06c9e1e3186037c0c9299fe399ee3fa","size":450}},"id":"driver_mlx90614","imports":["driver.mlx90614"],"name":"driver_mlx90614","schema":1,"title":"MLX90614 Driver","type":"module","version":"0.1.0-dev"}

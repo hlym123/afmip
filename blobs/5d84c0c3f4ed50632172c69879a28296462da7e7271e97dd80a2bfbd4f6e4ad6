@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/bme688.mpy":{"sha256":"e69882fdd59f9553899a8fb1e82c17ef5ca884b45980665078797a76d4efbae1","size":8683}},"id":"driver_bme688","imports":["driver.bme688"],"name":"driver_bme688","schema":1,"title":"BME688 Driver","type":"module","version":"1.0.0"}

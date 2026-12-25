@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_unit_display":"0.1.0-dev"},"files":{"unit/minioled.mpy":{"sha256":"65da2629d80c7d83eac7a9152df35259d1613a3205676fe0abc3f56cb867dd85","size":234}},"id":"unit_minioled","imports":["unit.minioled"],"name":"unit_minioled","schema":1,"title":"MiniOLED Unit","type":"module","version":"0.1.0-dev"}

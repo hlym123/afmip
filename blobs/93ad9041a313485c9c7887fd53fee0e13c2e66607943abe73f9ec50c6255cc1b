@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/fan.mpy":{"sha256":"a6d6a44fcf91b2f264024533b01c0fefaced723716940609b6bf2be128a33df2","size":524}},"id":"unit_fan","imports":["unit.fan"],"name":"unit_fan","schema":1,"title":"Fan Unit","type":"module","version":"0.1.0-dev"}

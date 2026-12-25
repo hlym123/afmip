@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/asr.mpy":{"sha256":"3f8fb941eb4866358b14015d92ac4cd58ff8a13ccf0f989bb45ff348935ba90d","size":3029}},"id":"unit_asr","imports":["unit.asr"],"name":"unit_asr","schema":1,"title":"ASR Unit","type":"module","version":"0.1.0-dev"}

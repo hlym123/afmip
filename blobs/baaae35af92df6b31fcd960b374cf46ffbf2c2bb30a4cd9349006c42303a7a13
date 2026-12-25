@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/pahub.mpy":{"sha256":"1c523815bde937d429ec17d862d297d1293d223a1a6a9f65b00df5b4da2f2b65","size":1408}},"id":"unit_pahub","imports":["unit.pahub"],"name":"unit_pahub","schema":1,"title":"PAHub Unit","type":"module","version":"0.1.0-dev"}

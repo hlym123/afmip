@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/audioplayer.mpy":{"sha256":"4a5b8647bec1d2741b5d9b36cd6fe5e16c179d63922a9b856056e34fe4abd6d6","size":3931}},"id":"unit_audioplayer","imports":["unit.audioplayer"],"name":"unit_audioplayer","schema":1,"title":"AudioPlayer Unit","type":"module","version":"0.1.0-dev"}

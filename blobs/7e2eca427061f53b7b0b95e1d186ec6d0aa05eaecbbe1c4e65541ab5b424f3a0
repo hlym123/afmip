@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_unit_display":"0.1.0-dev"},"files":{"unit/oled.mpy":{"sha256":"cc7c33cea93062d9f68d79f5bea29c922de8f711e6abe84716e0528bd1565d69","size":228}},"id":"unit_oled","imports":["unit.oled"],"name":"unit_oled","schema":1,"title":"OLED Unit","type":"module","version":"0.1.0-dev"}

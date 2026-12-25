@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/sht4x.mpy":{"sha256":"9a8ac29651290c976ada3e72af5e8c08b1307ee91e634b5006f31363ada86d5e","size":1971}},"id":"driver_sht4x","imports":["driver.sht4x"],"name":"driver_sht4x","schema":1,"title":"SHT4X Driver","type":"module","version":"0.1.0-dev"}

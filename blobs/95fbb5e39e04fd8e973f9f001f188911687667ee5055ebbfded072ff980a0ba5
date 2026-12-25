@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_timezone":"0.1.0-dev"},"files":{"unit/rtc8563.mpy":{"sha256":"bde943d8e5de56050b51b4d0519935d7b9f63fb05b0375a616eb8a465037f282","size":3842}},"id":"unit_rtc8563","imports":["unit.rtc8563"],"name":"unit_rtc8563","schema":1,"title":"RTC8563 Unit","type":"module","version":"0.1.0-dev"}

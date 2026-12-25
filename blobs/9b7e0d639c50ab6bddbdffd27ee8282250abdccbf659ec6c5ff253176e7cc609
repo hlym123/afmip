@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/reflective_ir.mpy":{"sha256":"50a17a2af5ae36db9fe1326c8468097ce2ed6f045fddb1d1c9d23cffb70e690d","size":776}},"id":"unit_reflective_ir","imports":["unit.reflective_ir"],"name":"unit_reflective_ir","schema":1,"title":"ReflectiveIR Unit","type":"module","version":"0.1.0-dev"}

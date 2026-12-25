@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"unit_pir":"0.1.0-dev"},"files":{"unit/hall_effect.mpy":{"sha256":"781a52ab522483debc5dfad69531a6b02f10302a7338f743d395f10989ac3cf2","size":241}},"id":"unit_hall_effect","imports":["unit.hall_effect"],"name":"unit_hall_effect","schema":1,"title":"HallEffect Unit","type":"module","version":"0.1.0-dev"}

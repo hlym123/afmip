@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_vl53l1x":"0.1.0-dev"},"files":{"unit/tof4m.mpy":{"sha256":"524dc1b310aaae8456d78e89e9e085a3c968d0c4f6e0a0fb0f59cb24c31ac3f5","size":141}},"id":"unit_tof4m","imports":["unit.tof4m"],"name":"unit_tof4m","schema":1,"title":"ToF4M Unit","type":"module","version":"0.1.0-dev"}

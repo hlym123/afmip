@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/ads1100.mpy":{"sha256":"f97f5300d1fccd6e59c494a5fadb8bf6e62dcbd959c0341819e813d5f63d10a5","size":1283}},"id":"driver_ads1100","imports":["driver.ads1100"],"name":"driver_ads1100","schema":1,"title":"ADS1100 Driver","type":"module","version":"0.1.0-dev"}

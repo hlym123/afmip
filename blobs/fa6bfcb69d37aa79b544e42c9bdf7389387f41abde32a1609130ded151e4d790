@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/qrcode.mpy":{"sha256":"dfed83ac61fcb4e5e3724cc8cea271386eb4f6f2c0298a20d366ff4cb7eef5cc","size":2717}},"id":"unit_qrcode","imports":["unit.qrcode"],"name":"unit_qrcode","schema":1,"title":"QRCode Unit","type":"module","version":"0.1.0-dev"}

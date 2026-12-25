@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/weight_i2c.mpy":{"sha256":"96e4dc8a37d25e0306a900b52229cb8348e25dd8e28469377978792207832425","size":1790}},"id":"unit_weight_i2c","imports":["unit.weight_i2c"],"name":"unit_weight_i2c","schema":1,"title":"WeightI2C Unit","type":"module","version":"0.1.0-dev"}

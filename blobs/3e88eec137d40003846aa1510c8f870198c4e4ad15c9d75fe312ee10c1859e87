@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_mpu6886":"0.1.0-dev"},"files":{"unit/imu.mpy":{"sha256":"44a0c11bf217910088b4de6e92603c187e2d22c57f61b90849ff328876dd6beb","size":1727}},"id":"unit_imu","imports":["unit.imu"],"name":"unit_imu","schema":1,"title":"IMU Unit","type":"module","version":"0.1.0-dev"}

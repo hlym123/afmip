@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/bmm350.mpy":{"sha256":"66d47418b02dc4879418893e9def526fb75eb88a96edb914347678060012ce46","size":2306}},"id":"driver_bmm350","imports":["driver.bmm350"],"name":"driver_bmm350","schema":1,"title":"BMM350 Driver","type":"module","version":"0.1.0-dev"}

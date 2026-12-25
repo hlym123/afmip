@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/acssr.mpy":{"sha256":"1a1d6e7056583482c2a0b5f9e2571ccc3530b859092594b92da9866a43ea53a8","size":1454}},"id":"unit_acssr","imports":["unit.acssr"],"name":"unit_acssr","schema":1,"title":"ACSSR Unit","type":"module","version":"0.1.0-dev"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_atgm336h":"0.1.0-dev"},"files":{"unit/gps_v11.mpy":{"sha256":"50bd40fe79004d25dc5084f192e32d5781221221b8b4daa5874e8765ae498ec4","size":242}},"id":"unit_gps_v11","imports":["unit.gps_v11"],"name":"unit_gps_v11","schema":1,"title":"GPSV11 Unit","type":"module","version":"0.1.0-dev"}

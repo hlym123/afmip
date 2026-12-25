@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/tube_pressure.mpy":{"sha256":"b788eacd08b81e47a451422e0077e1fef0ac9a155cdae099d497a731d3619bc3","size":655}},"id":"unit_tube_pressure","imports":["unit.tube_pressure"],"name":"unit_tube_pressure","schema":1,"title":"TubePressure Unit","type":"module","version":"0.1.0-dev"}

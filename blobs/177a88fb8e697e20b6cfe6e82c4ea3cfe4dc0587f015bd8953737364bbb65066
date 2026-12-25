@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/timerpwr.mpy":{"sha256":"13b73aa0a9498de83847f056e5023aa1defa4a564e23ce6484a964f7964f05d6","size":3176}},"id":"unit_timerpwr","imports":["unit.timerpwr"],"name":"unit_timerpwr","schema":1,"title":"TimerPWR Unit","type":"module","version":"0.1.0-dev"}

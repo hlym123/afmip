@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/ads1110.mpy":{"sha256":"fcb7c8b956f6e0b13ca31a7ded1c99b750b14c084409c25ce001169717303afd","size":879}},"id":"driver_ads1110","imports":["driver.ads1110"],"name":"driver_ads1110","schema":1,"title":"ADS1110 Driver","type":"module","version":"0.1.0-dev"}

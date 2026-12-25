@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/miniscale.mpy":{"sha256":"b519554c6747fdb5d665b4203286cf4aacfb04928fc485e423c1e43a4d379013","size":1426}},"id":"unit_miniscale","imports":["unit.miniscale"],"name":"unit_miniscale","schema":1,"title":"MiniScale Unit","type":"module","version":"0.1.0-dev"}

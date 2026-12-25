@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/bmi270_bmm150.mpy":{"sha256":"18d79a7820a4ea5c3d38a448cfd3cb672913f87ad8992554b03bb6881dc4c2fd","size":12895}},"id":"driver_bmi270_bmm150","imports":["driver.bmi270_bmm150"],"name":"driver_bmi270_bmm150","schema":1,"title":"BMI270 BMM150 Driver","type":"module","version":"0.1.0-dev"}

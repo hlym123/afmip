@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/laser_tx.mpy":{"sha256":"e7f6bb01a375a63bb455a6b2c8eede2e07d449086d728cb2591273743556b89b","size":700}},"id":"unit_laser_tx","imports":["unit.laser_tx"],"name":"unit_laser_tx","schema":1,"title":"LaserTX Unit","type":"module","version":"0.1.0-dev"}

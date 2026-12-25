@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/pbhub.mpy":{"sha256":"568b7061db76548ab8ce5604379a8504209328d66f5b0dad07bd73e363e9fc28","size":2157}},"id":"unit_pbhub","imports":["unit.pbhub"],"name":"unit_pbhub","schema":1,"title":"PBHub Unit","type":"module","version":"0.1.0-dev"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_scd40":"0.1.0-dev"},"files":{"unit/co2.mpy":{"sha256":"ed13324885951e2bf7eeaada204e722d3b6f412188fadf17f64d7f099427083f","size":228}},"id":"unit_co2","imports":["unit.co2"],"name":"unit_co2","schema":1,"title":"CO2 Unit","type":"module","version":"0.1.0-dev"}

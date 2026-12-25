@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/light.mpy":{"sha256":"a274468177c61ca2725434b8ef55402b99c08b5d685e41fe5715697533029437","size":553}},"id":"unit_light","imports":["unit.light"],"name":"unit_light","schema":1,"title":"Light Unit","type":"module","version":"0.1.0-dev"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_sths34pf80":"0.1.0-dev"},"files":{"unit/tmos.mpy":{"sha256":"863857fc5b42a3bb441b7c4e753af58bad0dfbd69ee257fafe4a142da75510a2","size":145}},"id":"unit_tmos","imports":["unit.tmos"],"name":"unit_tmos","schema":1,"title":"TMOS Unit","type":"module","version":"0.1.0-dev"}

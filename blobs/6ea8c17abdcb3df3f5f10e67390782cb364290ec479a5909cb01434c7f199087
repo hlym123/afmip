@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/weight.mpy":{"sha256":"1ba72018f8286f30a150d3b13c66e92cd4528a5f6df3ff7678091247aa558c30","size":1241}},"id":"unit_weight","imports":["unit.weight"],"name":"unit_weight","schema":1,"title":"Weight Unit","type":"module","version":"0.1.0-dev"}

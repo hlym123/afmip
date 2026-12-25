@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","dependencies":{"driver_st25r3916":"0.1.0-dev"},"files":{"driver/nfc.mpy":{"sha256":"bd7d417e514afbff8300a9adcb86b0e7e725683ee03ec70ad23869aa9a1f6c9d","size":5562}},"id":"driver_nfc","imports":["driver.nfc"],"name":"driver_nfc","schema":1,"title":"NFC Driver","type":"module","version":"0.1.0-dev"}

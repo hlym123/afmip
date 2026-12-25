@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_atecc608b_tngtls":"0.1.0-dev"},"files":{"unit/id.mpy":{"sha256":"7b3d168068361512a4330bd7ff870340c6f28976840aadf353831532941edfec","size":2580}},"id":"unit_id","imports":["unit.id"],"name":"unit_id","schema":1,"title":"ID Unit","type":"module","version":"0.1.0-dev"}

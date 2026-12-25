@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_bmp280":"0.1.0-dev","driver_qmp6988":">=1.0.0,<2.0.0"},"files":{"unit/bps.mpy":{"sha256":"9e6f82c5d17dafa2c7cc447164fdf566bd8d4b37dce1b00d56d7de4d93bb05c2","size":705}},"id":"unit_bps","imports":["unit.bps"],"name":"unit_bps","schema":1,"title":"BPS Unit","type":"module","version":"0.1.0-dev"}

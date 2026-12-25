@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_button_input":"0.1.0-dev","driver_neopixel":"0.1.0-dev"},"files":{"unit/key.mpy":{"sha256":"6b62e5c525e7294b3fedd403e49d74f3e31049dce00e8be21167db4282d97a56","size":438}},"id":"unit_key","imports":["unit.key"],"name":"unit_key","schema":1,"title":"Key Unit","type":"module","version":"0.1.0-dev"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","dependencies":{"driver_ads1115_meter":"0.1.0-dev"},"files":{"unit/vmeter.mpy":{"sha256":"aba9740bcbd7d18ba22f6fd28b534c5a085dcc21c1bfb7edcd912d6c3052ed9a","size":310}},"id":"unit_vmeter","imports":["unit.vmeter"],"name":"unit_vmeter","schema":1,"title":"Voltmeter Unit","type":"module","version":"0.1.0-dev"}

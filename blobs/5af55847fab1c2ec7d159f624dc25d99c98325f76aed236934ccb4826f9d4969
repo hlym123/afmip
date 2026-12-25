@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/synth.mpy":{"sha256":"e575c3dded286c807423d27275e897a7f728de185470b557bb8ad64ed3cd2267","size":5673}},"id":"unit_synth","imports":["unit.synth"],"name":"unit_synth","schema":1,"title":"Synth Unit","type":"module","version":"0.1.0-dev"}

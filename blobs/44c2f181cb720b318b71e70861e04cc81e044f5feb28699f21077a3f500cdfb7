@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/ultrasonic_io.mpy":{"sha256":"839dfcfd1b79ca2b11a53ae7a78d0221cf982988539359677dfef9e59855e5ae","size":737}},"id":"unit_ultrasonic_io","imports":["unit.ultrasonic_io"],"name":"unit_ultrasonic_io","schema":1,"title":"UltrasoundIO Unit","type":"module","version":"0.1.0-dev"}

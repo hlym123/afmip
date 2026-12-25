@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"unit","files":{"unit/digi_clock.mpy":{"sha256":"213d23ba104495315e794300dfb0e588303bb668955e45f1a940fd07ed3cd355","size":1038}},"id":"unit_digi_clock","imports":["unit.digi_clock"],"name":"unit_digi_clock","schema":1,"title":"DigiClock Unit","type":"module","version":"0.1.0-dev"}
