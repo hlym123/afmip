@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[31],"category":"driver","files":{"driver/bh1750.mpy":{"sha256":"61fcd6b91ac2e21587a83d1543545362e39c64ddb0d7fba25470a6e007cf4b9c","size":1342}},"id":"driver_bh1750","imports":["driver.bh1750"],"name":"driver_bh1750","schema":1,"title":"BH1750 Driver","type":"module","version":"1.0.0"}
