@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/grove2grove.mpy":{"sha256":"d1293a044e348205082ac0a1a6fb01dd321f6937ceb9a9dc19154385ba33ab85","size":690}},"id":"unit_grove2grove","imports":["unit.grove2grove"],"name":"unit_grove2grove","schema":1,"title":"Grove2Grove Unit","type":"module","version":"0.1.0-dev"}

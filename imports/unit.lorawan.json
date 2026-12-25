@@ -1,1 +1,1 @@
-[{"artifact":"9d199a9e65243ae4c5639a35b7e12efd8a706053a4fefc717a49adcbc2cf6d84","imports":["unit.lorawan"],"name":"unit_lorawan","size":363,"title":"LoRaWAN Unit","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"4ce9636e772aff11c31f87c0033989e073c234111d41e7486ca549e9309b450f","imports":["unit.lorawan"],"name":"unit_lorawan","size":372,"title":"LoRaWAN Unit","type":"module","version":"0.1.0-dev"}]

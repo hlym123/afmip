@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/paj7620.mpy":{"sha256":"5deb6f5268ac86cf13bd0fed3f557b6594c9b7161e4c430fcb672622abbf8e28","size":4695}},"id":"driver_paj7620","imports":["driver.paj7620"],"name":"driver_paj7620","schema":1,"title":"PAJ7620 Driver","type":"module","version":"0.1.0-dev"}

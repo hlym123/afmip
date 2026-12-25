@@ -1,1 +1,1 @@
-[{"artifact":"3fb51c2af6c21485170d5c4e3477220760b1a5bd318dd41a9385feaa18bc6e06","imports":["driver.mifare_classic1"],"name":"driver_mifare_classic1","size":370,"title":"MIFARE CLASSIC1 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"752ed12979385a1dd3a96870bea736e8ec19930f6bac93fb586a381f9add7f27","imports":["driver.mifare_classic1"],"name":"driver_mifare_classic1","size":379,"title":"MIFARE CLASSIC1 Driver","type":"module","version":"0.1.0-dev"}]

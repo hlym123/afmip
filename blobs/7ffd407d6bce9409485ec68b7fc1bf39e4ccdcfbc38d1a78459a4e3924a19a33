@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/sgp30.mpy":{"sha256":"a7a16b8d8b754ebcbde48420aea1d962eaacff3e31e4a9c82533822b6ba1fb7a","size":3124}},"id":"driver_sgp30","imports":["driver.sgp30"],"name":"driver_sgp30","schema":1,"title":"SGP30 Driver","type":"module","version":"0.1.0-dev"}

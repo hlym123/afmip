@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/rollercan.mpy":{"sha256":"d10b548aa0e565b176ce631d898f9582cc6304025f1b450a7c3b653dc8863252","size":8865}},"id":"unit_rollercan","imports":["unit.rollercan"],"name":"unit_rollercan","schema":1,"title":"RollerCAN Unit","type":"module","version":"0.1.0-dev"}

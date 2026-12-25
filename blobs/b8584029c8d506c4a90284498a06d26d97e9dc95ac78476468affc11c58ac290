@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_adxl34x":"0.1.0-dev"},"files":{"unit/accel.mpy":{"sha256":"42d68350f855acbd99d804f0ddde412976ed518002861ddaf0610eba126e7391","size":1067}},"id":"unit_accel","imports":["unit.accel"],"name":"unit_accel","schema":1,"title":"Accel Unit","type":"module","version":"0.1.0-dev"}

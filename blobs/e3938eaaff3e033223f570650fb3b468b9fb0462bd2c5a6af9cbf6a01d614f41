@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/drf1609h.mpy":{"sha256":"e76c98a3a90e2484571924a08ab9d09f6751c6d3575aff20e182ea886342cdf0","size":5447}},"id":"driver_drf1609h","imports":["driver.drf1609h"],"name":"driver_drf1609h","schema":1,"title":"DRF1609H Driver","type":"module","version":"0.1.0-dev"}

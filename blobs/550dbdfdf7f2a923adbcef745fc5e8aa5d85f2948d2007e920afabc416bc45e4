@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_simcom":"0.1.0-dev"},"files":{"unit/catm.mpy":{"sha256":"5483d41b77a39077ee00cb7c461d25bfd058b3af621eb9f41e6cee091058dd53","size":640}},"id":"unit_catm","imports":["unit.catm"],"name":"unit_catm","schema":1,"title":"CATM Unit","type":"module","version":"0.1.0-dev"}

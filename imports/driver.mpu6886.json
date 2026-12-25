@@ -1,1 +1,1 @@
-[{"artifact":"b5c0c19c439b642053b8b59cd665035707af4f04d7db11307a5839e2912debf0","imports":["driver.mpu6886"],"name":"driver_mpu6886","size":330,"title":"MPU6886 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"1076988acdfdf1a82c82f8cd13724e73ddab4264a7bb7d0ebb6baf24fcbb607f","imports":["driver.mpu6886"],"name":"driver_mpu6886","size":339,"title":"MPU6886 Driver","type":"module","version":"0.1.0-dev"}]

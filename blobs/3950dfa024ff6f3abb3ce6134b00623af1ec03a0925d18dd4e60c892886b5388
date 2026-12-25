@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_unit_display":"0.1.0-dev"},"files":{"unit/lcd.mpy":{"sha256":"18df2c8d4411d9a51003397d376c03efddbd7102032fec372d265bbd930193a3","size":514}},"id":"unit_lcd","imports":["unit.lcd"],"name":"unit_lcd","schema":1,"title":"LCD Unit","type":"module","version":"0.1.0-dev"}

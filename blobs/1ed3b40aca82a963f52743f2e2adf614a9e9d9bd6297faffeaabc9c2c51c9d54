@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/ads1115_meter.mpy":{"sha256":"596929d9423b8c9f66ba690fb5f3f1f56ced6f1f1792cb98c015cd1edc6fbb88","size":2230}},"id":"driver_ads1115_meter","imports":["driver.ads1115_meter"],"name":"driver_ads1115_meter","schema":1,"title":"ADS1115 METER Driver","type":"module","version":"0.1.0-dev"}

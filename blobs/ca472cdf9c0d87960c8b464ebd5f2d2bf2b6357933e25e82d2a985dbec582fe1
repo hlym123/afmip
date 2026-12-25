@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/button_input.mpy":{"sha256":"f8329be7581440611a713abfcd587754da3b1f3dc5b08a40d61a8a131d9395ce","size":842}},"id":"driver_button_input","imports":["driver.button_input"],"name":"driver_button_input","schema":1,"title":"BUTTON INPUT Driver","type":"module","version":"0.1.0-dev"}

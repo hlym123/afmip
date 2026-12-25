@@ -1,1 +1,1 @@
-[{"artifact":"02389ab2ed19633637f95342f473c88513039c1f0e194bcd3087187da83b68b1","imports":["driver.haptic"],"name":"driver_haptic","size":373,"title":"HAPTIC Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"45b727caf5bf3e429c8bab425be361166e8ec3a5fd7a7aa7057e722a80c987d7","imports":["driver.haptic"],"name":"driver_haptic","size":382,"title":"HAPTIC Driver","type":"module","version":"0.1.0-dev"}]

@@ -1,1 +1,1 @@
-[{"artifact":"9a7cb3a7e838a8029887e70a063a89583f2ad3da90942b1fb3c1efab6d9ce9fb","imports":["driver.bmm350"],"name":"driver_bmm350","size":325,"title":"BMM350 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"549d65114e5dea9d8b4b3472e99a442e570182d8af9b16ff85baabab53e2d716","imports":["driver.bmm350"],"name":"driver_bmm350","size":334,"title":"BMM350 Driver","type":"module","version":"0.1.0-dev"}]

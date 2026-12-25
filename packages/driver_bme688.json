@@ -1,1 +1,1 @@
-[{"artifact":"5d84c0c3f4ed50632172c69879a28296462da7e7271e97dd80a2bfbd4f6e4ad6","imports":["driver.bme688"],"name":"driver_bme688","size":321,"title":"BME688 Driver","type":"module","version":"1.0.0"}]
+[{"artifact":"14d9d0fbc25e299b6e601fddd5048d7ca810154cba1f7790354b4e662806681f","imports":["driver.bme688"],"name":"driver_bme688","size":330,"title":"BME688 Driver","type":"module","version":"1.0.0"}]

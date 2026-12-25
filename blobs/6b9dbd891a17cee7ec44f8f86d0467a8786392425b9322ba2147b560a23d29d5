@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_mcp4725":"0.1.0-dev"},"files":{"unit/dac.mpy":{"sha256":"9ffee130ba61c64365e5a9b5c9bfd46867fa2045c1b120838d5d2199a3045728","size":137}},"id":"unit_dac","imports":["unit.dac"],"name":"unit_dac","schema":1,"title":"DAC Unit","type":"module","version":"0.1.0-dev"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_mlx90614":"0.1.0-dev"},"files":{"unit/ncir.mpy":{"sha256":"f1c7e80dfeff1065a594a9ed28fee4d668881fa8f2779fda75c7fe5f0a6a6c99","size":141}},"id":"unit_ncir","imports":["unit.ncir"],"name":"unit_ncir","schema":1,"title":"NCIR Unit","type":"module","version":"0.1.0-dev"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/pca9554.mpy":{"sha256":"c24f2393b9733fda40d09e170e8d49fa502b94e97124f1974bcb148c8e25a677","size":1252}},"id":"driver_pca9554","imports":["driver.pca9554"],"name":"driver_pca9554","schema":1,"title":"PCA9554 Driver","type":"module","version":"0.1.0-dev"}

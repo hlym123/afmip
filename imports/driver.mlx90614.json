@@ -1,1 +1,1 @@
-[{"artifact":"b4dc503489c12b2aa3043529c0ce68a1accedc22bcc0502c00969946bc78b72d","imports":["driver.mlx90614"],"name":"driver_mlx90614","size":334,"title":"MLX90614 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"3131e38b89cb3c32211283ddac102860d2ab647b5908f3b8fc7405f9e36b6c1f","imports":["driver.mlx90614"],"name":"driver_mlx90614","size":343,"title":"MLX90614 Driver","type":"module","version":"0.1.0-dev"}]

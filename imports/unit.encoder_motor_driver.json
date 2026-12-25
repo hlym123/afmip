@@ -1,1 +1,1 @@
-[{"artifact":"2245de81ba56b709b4dadda3d55c7f602e5e87a87f069ef4edc94c8eadb14ea3","imports":["unit.encoder_motor_driver"],"name":"unit_encoder_motor_driver","size":381,"title":"EncoderMotorDriver Unit","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"e43511ec6405f6865c176dd600eac11c2b91c51e2386922dd96c387ff1fc8869","imports":["unit.encoder_motor_driver"],"name":"unit_encoder_motor_driver","size":390,"title":"EncoderMotorDriver Unit","type":"module","version":"0.1.0-dev"}]

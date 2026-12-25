@@ -1,1 +1,1 @@
-[{"artifact":"ddab3e2da81df749325882846bc15c4220cfa30e71b53ff12aa430f42b6fa106","imports":["driver.sgp30"],"name":"driver_sgp30","size":320,"title":"SGP30 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"7ffd407d6bce9409485ec68b7fc1bf39e4ccdcfbc38d1a78459a4e3924a19a33","imports":["driver.sgp30"],"name":"driver_sgp30","size":329,"title":"SGP30 Driver","type":"module","version":"0.1.0-dev"}]

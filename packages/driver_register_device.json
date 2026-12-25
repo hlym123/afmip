@@ -1,1 +1,1 @@
-[{"artifact":"836995594c41414c3b15a5d3ad6c76d13b327a79c5d89afea154012e74096479","imports":["driver.register_device"],"name":"driver_register_device","size":437,"title":"REGISTER DEVICE Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"9c72b4355a4f225200e44b63f89a79c1715fd754ecfefeb8c33cba37d6d2849a","imports":["driver.register_device"],"name":"driver_register_device","size":446,"title":"REGISTER DEVICE Driver","type":"module","version":"0.1.0-dev"}]

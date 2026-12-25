@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/jrd4035/__init__.mpy":{"sha256":"635f07b7f119d2f814cecc96a3e873cbe749ea1b2751375e246ee2489e11c7c3","size":8856}},"id":"driver_jrd4035","imports":["driver.jrd4035"],"name":"driver_jrd4035","schema":1,"title":"JRD4035 Driver","type":"module","version":"0.1.0-dev"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/vl53l1x.mpy":{"sha256":"2e3ed9f07136f1830bbbedc9c099737502aa9715eec6723ecc9cd1a579e10e26","size":2528}},"id":"driver_vl53l1x","imports":["driver.vl53l1x"],"name":"driver_vl53l1x","schema":1,"title":"VL53L1X Driver","type":"module","version":"0.1.0-dev"}

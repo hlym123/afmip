@@ -1,1 +1,1 @@
-[{"artifact":"cd155cf430836846df2904b9f9dbcbe63a05f8162c7bd594f44d9e7e57127ddb","imports":["unit.weight_i2c"],"name":"unit_weight_i2c","size":332,"title":"WeightI2C Unit","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"1a516609bf46caf94f6f298446716d244c324d2ecc23678b055b87bf9073c8e8","imports":["unit.weight_i2c"],"name":"unit_weight_i2c","size":341,"title":"WeightI2C Unit","type":"module","version":"0.1.0-dev"}]

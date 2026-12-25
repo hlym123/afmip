@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/ssr.mpy":{"sha256":"0a933a4b5875b53e6733a25e8281c9a7ae86da9286429ad1ddfd65b353af6658","size":478}},"id":"unit_ssr","imports":["unit.ssr"],"name":"unit_ssr","schema":1,"title":"SSR Unit","type":"module","version":"0.1.0-dev"}

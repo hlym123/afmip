@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_ads1100":"0.1.0-dev"},"files":{"unit/adc.mpy":{"sha256":"026eb5f696f1ea615184e471698271202d7087517f6f8f1d46b278ff7f91e1c5","size":137}},"id":"unit_adc","imports":["unit.adc"],"name":"unit_adc","schema":1,"title":"ADC Unit","type":"module","version":"0.1.0-dev"}

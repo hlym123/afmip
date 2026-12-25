@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_paj7620":"0.1.0-dev"},"files":{"unit/gesture.mpy":{"sha256":"03687608800f5d15d0735792d8a748b43c3b21389a099c74de063d134fb5c20a","size":520}},"id":"unit_gesture","imports":["unit.gesture"],"name":"unit_gesture","schema":1,"title":"Gesture Unit","type":"module","version":"0.1.0-dev"}

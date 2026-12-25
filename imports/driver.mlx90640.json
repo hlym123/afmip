@@ -1,1 +1,1 @@
-[{"artifact":"a2e58cfa8412fdc5068b7ceb1f500b2d7d634d864d7e14fb04d2b4a5a246f100","imports":["driver.mlx90640"],"name":"driver_mlx90640","size":331,"title":"MLX90640 Driver","type":"module","version":"1.0.0"}]
+[{"artifact":"d4b15c5030071c0397246afc48c4dacb2ce2bae28eae7c9cd640e49fbbad9240","imports":["driver.mlx90640"],"name":"driver_mlx90640","size":340,"title":"MLX90640 Driver","type":"module","version":"1.0.0"}]

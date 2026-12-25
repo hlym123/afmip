@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/kmeter.mpy":{"sha256":"af62f8c6166bf0f83445d685b76237223025cba8dd9d0efdd98cea5a9e87c1b8","size":1174}},"id":"unit_kmeter","imports":["unit.kmeter"],"name":"unit_kmeter","schema":1,"title":"KMeter Unit","type":"module","version":"0.1.0-dev"}

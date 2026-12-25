@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_timer_thread":"0.1.0-dev"},"files":{"unit/gps.mpy":{"sha256":"71f5e61ebc5e4f3e242be8b9802d442603b55f12c9016c107e00f29bdc69b2d4","size":1986}},"id":"unit_gps","imports":["unit.gps"],"name":"unit_gps","schema":1,"title":"GPS Unit","type":"module","version":"0.1.0-dev"}

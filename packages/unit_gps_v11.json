@@ -1,1 +1,1 @@
-[{"artifact":"6d6862b2da0be821f6e92add99a325348860d8fd47e83f7717f4ce53531ece1f","imports":["unit.gps_v11"],"name":"unit_gps_v11","size":363,"title":"GPSV11 Unit","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"72986485df8906a133e8759e8f58bf6b2927d2efb3b4409de314a3bd7a456253","imports":["unit.gps_v11"],"name":"unit_gps_v11","size":372,"title":"GPSV11 Unit","type":"module","version":"0.1.0-dev"}]

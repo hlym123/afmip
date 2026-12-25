@@ -1,1 +1,1 @@
-[{"artifact":"392c5cfb1c15da2eee21a0bdbfe3fc1d73c516fb090e70c35f2ff2b88bbf64ff","imports":["driver.timezone"],"name":"driver_timezone","size":335,"title":"TIMEZONE Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"bde9be5d678c6b532c121f27d8ee7645728a01a54add3553237164327ce3b2a1","imports":["driver.timezone"],"name":"driver_timezone","size":344,"title":"TIMEZONE Driver","type":"module","version":"0.1.0-dev"}]

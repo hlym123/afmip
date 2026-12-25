@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/cardkb.mpy":{"sha256":"6ee747dfb8bdb5dcda806ffc7992cf9889f4e11a06fd539dc481fc48911dbf5b","size":4633}},"id":"unit_cardkb","imports":["unit.cardkb"],"name":"unit_cardkb","schema":1,"title":"CardKB Unit","type":"module","version":"0.1.0-dev"}

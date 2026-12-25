@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_simcom":"0.1.0-dev"},"files":{"unit/nbiot.mpy":{"sha256":"e61fb7aab592d170a33be8c40db806fc8c1aa201c888a0ba7b83dee7c9c6106e","size":601}},"id":"unit_nbiot","imports":["unit.nbiot"],"name":"unit_nbiot","schema":1,"title":"NBIOT Unit","type":"module","version":"0.1.0-dev"}

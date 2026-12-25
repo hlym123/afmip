@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_tcs3472":"0.1.0-dev"},"files":{"unit/color.mpy":{"sha256":"72ac3eab9111b0bc1b95e5f8c2b9561f7fab78344bd0fce595eb5f98bfa7ebbb","size":141}},"id":"unit_color","imports":["unit.color"],"name":"unit_color","schema":1,"title":"Color Unit","type":"module","version":"0.1.0-dev"}

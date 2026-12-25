@@ -1,1 +1,1 @@
-[{"artifact":"cd5708de88f4af4d8133681ac50b833d8f8ca15f2b5f3ff556fc4ee15ed05801","imports":["driver.sam2695"],"name":"driver_sam2695","size":330,"title":"SAM2695 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"28cd73f2777be6d3573c05f1e6721c1dff6aed9234fd7dfc41aff83974b3969f","imports":["driver.sam2695"],"name":"driver_sam2695","size":339,"title":"SAM2695 Driver","type":"module","version":"0.1.0-dev"}]

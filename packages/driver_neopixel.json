@@ -1,1 +1,1 @@
-[{"artifact":"e424c4b42650986dce69d42387b499f19f09dcbe833842c2458d58be5bd36d9f","imports":["driver.neopixel"],"name":"driver_neopixel","size":580,"title":"NEOPIXEL Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"00c785c88e656e52d7c177741c805bb871a32972f5d5a018283fce4630d75f61","imports":["driver.neopixel"],"name":"driver_neopixel","size":589,"title":"NEOPIXEL Driver","type":"module","version":"0.1.0-dev"}]

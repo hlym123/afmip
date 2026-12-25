@@ -1,1 +1,1 @@
-[{"artifact":"7a8b365d6c05a50f32cd8a0bc5c1c8b91d07ed5daee630e7bec83e18ee414013","imports":["driver.mcp4725"],"name":"driver_mcp4725","size":330,"title":"MCP4725 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"23e247c3f168288cbde36792635a0bf7226b154b7b5bc0f06e41c1f7db1422a1","imports":["driver.mcp4725"],"name":"driver_mcp4725","size":339,"title":"MCP4725 Driver","type":"module","version":"0.1.0-dev"}]

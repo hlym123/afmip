@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"unit_rs485":"0.1.0-dev"},"files":{"unit/rs485_iso.mpy":{"sha256":"7c6dc4d4236f5bf965d2252a0131f963942c679d8b6c8883325006fbb66de9d2","size":144}},"id":"unit_rs485_iso","imports":["unit.rs485_iso"],"name":"unit_rs485_iso","schema":1,"title":"ISO485 Unit","type":"module","version":"0.1.0-dev"}

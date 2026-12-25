@@ -1,1 +1,1 @@
-[{"artifact":"dd4c7e320567a683954322b198342221d489826f6659df397364be27d696f0b6","imports":["driver.bmp280"],"name":"driver_bmp280","size":441,"title":"BMP280 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"d127ee307a9d4f1e5b48232085f54aac936dc0020a7b14a408e80bdae67912b7","imports":["driver.bmp280"],"name":"driver_bmp280","size":450,"title":"BMP280 Driver","type":"module","version":"0.1.0-dev"}]

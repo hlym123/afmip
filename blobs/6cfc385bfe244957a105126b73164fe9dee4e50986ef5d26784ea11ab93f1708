@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/bytebutton.mpy":{"sha256":"084391d73e2681e49a62515f640c8a028c5a7ee3e7d12b6e076d714c780aeffd","size":2682}},"id":"unit_bytebutton","imports":["unit.bytebutton"],"name":"unit_bytebutton","schema":1,"title":"ByteButton Unit","type":"module","version":"0.1.0-dev"}

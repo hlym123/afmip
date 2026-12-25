@@ -1,1 +1,1 @@
-[{"artifact":"df0b619841a57e8d21d39295bb236f4179f02b4e500ff6b4d3d6a86b602afb79","imports":["driver.unit_display"],"name":"driver_unit_display","size":355,"title":"UNIT DISPLAY Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"1dfd5a174e2ee7fc6794c9726fdbfb68c00840da3ecbb9371a3f0ea8528967af","imports":["driver.unit_display"],"name":"driver_unit_display","size":364,"title":"UNIT DISPLAY Driver","type":"module","version":"0.1.0-dev"}]

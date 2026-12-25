@@ -1,1 +1,1 @@
-[{"artifact":"fc048e1b322d1413f5d3b266a2aeec95940e28473d33777caca80fb119c83165","imports":["driver.bmi270_bmm150"],"name":"driver_bmi270_bmm150","size":361,"title":"BMI270 BMM150 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"981044c929f65d0b9a8a964077e0f7e16e9085d1a5bc83fa84082f1f766cba5f","imports":["driver.bmi270_bmm150"],"name":"driver_bmi270_bmm150","size":370,"title":"BMI270 BMM150 Driver","type":"module","version":"0.1.0-dev"}]

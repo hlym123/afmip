@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_pca9554":"0.1.0-dev"},"files":{"unit/extio.mpy":{"sha256":"1c0903e05400261bce40dcd41899f5c9b7e7f9625108563cb0b1a383138f6d83","size":141}},"id":"unit_extio","imports":["unit.extio"],"name":"unit_extio","schema":1,"title":"EXTIO Unit","type":"module","version":"0.1.0-dev"}

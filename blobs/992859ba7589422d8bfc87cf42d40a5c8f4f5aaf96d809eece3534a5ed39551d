@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/ina226.mpy":{"sha256":"60d44f4a25c873ede2a0a96222f7facb9695a32e4058f0412007a57de62e54e8","size":2247}},"id":"driver_ina226","imports":["driver.ina226"],"name":"driver_ina226","schema":1,"title":"INA226 Driver","type":"module","version":"0.1.0-dev"}

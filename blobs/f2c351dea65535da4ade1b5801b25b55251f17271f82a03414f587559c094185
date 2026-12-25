@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_simcom":"0.1.0-dev"},"files":{"unit/cat1.mpy":{"sha256":"35527ba8590d437e95ee4ffad8b20619abe64d0e72ed11043f72c6213c21baca","size":839}},"id":"unit_cat1","imports":["unit.cat1"],"name":"unit_cat1","schema":1,"title":"Cat1 Unit","type":"module","version":"0.1.0-dev"}

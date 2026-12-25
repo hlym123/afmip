@@ -1,1 +1,1 @@
-[{"artifact":"457b9e89c5778fe41971564fbb16b69e52b4e91c55ddabe49279a6faf3fa2957","imports":["unit.rs485_iso"],"name":"unit_rs485_iso","size":366,"title":"ISO485 Unit","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"efe70c0fb4b69eaa56450abb7e337f54598ff60fc35f3de388bd77c96cf2db54","imports":["unit.rs485_iso"],"name":"unit_rs485_iso","size":375,"title":"ISO485 Unit","type":"module","version":"0.1.0-dev"}]

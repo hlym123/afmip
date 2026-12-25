@@ -1,1 +1,1 @@
-[{"artifact":"365bda1a55952b3c191e5b50b5d8f7f5668a7062463ddf3d14bed94460285f61","imports":["driver.nfc"],"name":"driver_nfc","size":358,"title":"NFC Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"d9adb8d4d228feadce8ed12cb377117309045ef6c8c3e1bac1f1323d4817cf28","imports":["driver.nfc"],"name":"driver_nfc","size":367,"title":"NFC Driver","type":"module","version":"0.1.0-dev"}]

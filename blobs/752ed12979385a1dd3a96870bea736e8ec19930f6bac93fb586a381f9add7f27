@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/mifare_classic1.mpy":{"sha256":"ba1271b5ea41a76fe764235527f16a860cd98b5ce0a32977ff4ba14d9aa51615","size":2482}},"id":"driver_mifare_classic1","imports":["driver.mifare_classic1"],"name":"driver_mifare_classic1","schema":1,"title":"MIFARE CLASSIC1 Driver","type":"module","version":"0.1.0-dev"}

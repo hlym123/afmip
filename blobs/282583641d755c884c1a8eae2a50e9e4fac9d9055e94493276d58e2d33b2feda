@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/watering.mpy":{"sha256":"361e78bb75f62ea8654fc842e1e8e07b328532ab8cc89719c8d9a8a916e9e690","size":581}},"id":"unit_watering","imports":["unit.watering"],"name":"unit_watering","schema":1,"title":"Watering Unit","type":"module","version":"0.1.0-dev"}

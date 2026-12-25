@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/sht30.mpy":{"sha256":"2974bc6eec3db86dd48f428a335ca4cc847d80df2c534eff9e80180bdf6ba341","size":1463}},"id":"driver_sht30","imports":["driver.sht30"],"name":"driver_sht30","schema":1,"title":"SHT30 Driver","type":"module","version":"1.0.0"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/tcs3472.mpy":{"sha256":"bef1aa86857a40bacc95d1f16d6d1d5ea9e830e1dee04b6e1bc28203c9c90cc9","size":3631}},"id":"driver_tcs3472","imports":["driver.tcs3472"],"name":"driver_tcs3472","schema":1,"title":"TCS3472 Driver","type":"module","version":"0.1.0-dev"}

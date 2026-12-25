@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/soft_timer.mpy":{"sha256":"cd835ba40e9c5802c90f2cb9c56e80b710d3f3cb8acc4e97313703f823c0856f","size":896}},"id":"driver_soft_timer","imports":["driver.soft_timer"],"name":"driver_soft_timer","schema":1,"title":"SOFT TIMER Driver","type":"module","version":"0.1.0-dev"}

@@ -1,1 +1,1 @@
-[{"artifact":"87ead21e8e12860dad6ee4f84427f59097d98721ce62ca2834fa1719c91f6454","imports":["unit.catm_gnss"],"name":"unit_catm_gnss","size":371,"title":"CATMGNSS Unit","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"1c816cc9860f52fb35228e85f7a547a4844b732c3dd74b60460ba8a69fadd942","imports":["unit.catm_gnss"],"name":"unit_catm_gnss","size":380,"title":"CATMGNSS Unit","type":"module","version":"0.1.0-dev"}]

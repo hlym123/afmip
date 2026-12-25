@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/spl06.mpy":{"sha256":"5b3b739d869a043fbda1328d7f31fb6cb71ff42597e7f6e125a4e498c1461979","size":1868}},"id":"driver_spl06","imports":["driver.spl06"],"name":"driver_spl06","schema":1,"title":"SPL06 Driver","type":"module","version":"0.1.0-dev"}

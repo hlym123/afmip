@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_fpc1020a":"0.1.0-dev"},"files":{"unit/finger.mpy":{"sha256":"6f942209ba8dfae86614024011480f93e86dccf346db9d9353970b0da55700c5","size":365}},"id":"unit_finger","imports":["unit.finger"],"name":"unit_finger","schema":1,"title":"Finger Unit","type":"module","version":"0.1.0-dev"}

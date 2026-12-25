@@ -1,1 +1,1 @@
-[{"artifact":"9f2d76aed612d2e3b202766c5db9745c90f69b7126b5bbfb2fd2847b85b19de2","imports":["driver.ina226"],"name":"driver_ina226","size":325,"title":"INA226 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"992859ba7589422d8bfc87cf42d40a5c8f4f5aaf96d809eece3534a5ed39551d","imports":["driver.ina226"],"name":"driver_ina226","size":334,"title":"INA226 Driver","type":"module","version":"0.1.0-dev"}]

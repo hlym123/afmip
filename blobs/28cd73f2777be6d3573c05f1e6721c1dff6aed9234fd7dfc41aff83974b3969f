@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/sam2695.mpy":{"sha256":"2c92f830d8535f7c4457e7ce13209428e4023c9dfba7c306475122c3e6cfa060","size":6136}},"id":"driver_sam2695","imports":["driver.sam2695"],"name":"driver_sam2695","schema":1,"title":"SAM2695 Driver","type":"module","version":"0.1.0-dev"}

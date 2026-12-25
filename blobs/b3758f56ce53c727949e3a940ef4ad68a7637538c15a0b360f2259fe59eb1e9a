@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/mq.mpy":{"sha256":"e2697fd20ff147e60646dd72e0094484343846f418379cf144b64e81852f72fa","size":1623}},"id":"unit_mq","imports":["unit.mq"],"name":"unit_mq","schema":1,"title":"MQ Unit","type":"module","version":"0.1.0-dev"}

@@ -1,1 +1,1 @@
-[{"artifact":"7432688339ab8bc5249044216708b54e15dee445294490a1e132400f0f74ede8","imports":["driver.adxl34x"],"name":"driver_adxl34x","size":330,"title":"ADXL34X Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"7cc8e1dcf45a306d2861b3faa9929056f0c15e797c5eae96fd97bd720068258b","imports":["driver.adxl34x"],"name":"driver_adxl34x","size":339,"title":"ADXL34X Driver","type":"module","version":"0.1.0-dev"}]

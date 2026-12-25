@@ -1,1 +1,1 @@
-[{"artifact":"c171d6ad06405ab54bee43b43fdfc0cea3cb0753740cf268d1d1ddbb1b66d9d3","imports":["driver.tcs3472"],"name":"driver_tcs3472","size":330,"title":"TCS3472 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"ae7194daa553d41cc1e2bc03f3d494e041a664e2e28fd0b83ebd028e9cbfa0ad","imports":["driver.tcs3472"],"name":"driver_tcs3472","size":339,"title":"TCS3472 Driver","type":"module","version":"0.1.0-dev"}]

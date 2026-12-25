@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_ads1115_meter":"0.1.0-dev"},"files":{"unit/ameter.mpy":{"sha256":"734472c7e1661e519a68bd0185961a5aa35c9a9c2666943ce21a4847f44e0c38","size":302}},"id":"unit_ameter","imports":["unit.ameter"],"name":"unit_ameter","schema":1,"title":"AMeter Unit","type":"module","version":"0.1.0-dev"}

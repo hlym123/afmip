@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/roller485.mpy":{"sha256":"d5a6d98e9c88ef4ea2c8a64835755b0296219028075388143e25cf4708eeacfe","size":8110}},"id":"unit_roller485","imports":["unit.roller485"],"name":"unit_roller485","schema":1,"title":"Roller485 Unit","type":"module","version":"0.1.0-dev"}

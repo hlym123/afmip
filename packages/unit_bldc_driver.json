@@ -1,1 +1,1 @@
-[{"artifact":"5d23b373ea924a297b9e9683fee78fe24646d8aa859573ae648b13b23d9f0fb4","imports":["unit.bldc_driver"],"name":"unit_bldc_driver","size":337,"title":"BLDCDriver Unit","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"3d43aab182cedb7e3d5211e1c7aa48e6d95a759624e8570b1370f1814b438dab","imports":["unit.bldc_driver"],"name":"unit_bldc_driver","size":346,"title":"BLDCDriver Unit","type":"module","version":"0.1.0-dev"}]

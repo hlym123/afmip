@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_vl53l0x":">=1.0.0,<2.0.0"},"files":{"unit/tof.mpy":{"sha256":"a8eb34fa905cfcaa248710a05ea051a42c3d834b8ab182cd05fd1bdec0111583","size":237}},"id":"unit_tof","imports":["unit.tof"],"name":"unit_tof","schema":1,"title":"ToF Unit","type":"module","version":"0.1.0-dev"}

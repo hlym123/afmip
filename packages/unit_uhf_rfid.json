@@ -1,1 +1,1 @@
-[{"artifact":"f7f83f2618820b18fbbca44b8842e48e17d11cf9df7efe7925e479756d9df66a","imports":["unit.uhf_rfid"],"name":"unit_uhf_rfid","size":368,"title":"UHFRFID Unit","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"24643116e3ff61912afc6f4ef64ffd0308b1ded12e762bdd4066439cd8407086","imports":["unit.uhf_rfid"],"name":"unit_uhf_rfid","size":377,"title":"UHFRFID Unit","type":"module","version":"0.1.0-dev"}]

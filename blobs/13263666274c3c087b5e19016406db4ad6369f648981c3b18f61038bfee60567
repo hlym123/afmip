@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","dependencies":{"driver_soft_timer":"0.1.0-dev"},"files":{"driver/e220.mpy":{"sha256":"647958d6bf97d7e708980e4b5ed91e76f2ab4125260c5bb78495226ac021a1ee","size":2009}},"id":"driver_e220","imports":["driver.e220"],"name":"driver_e220","schema":1,"title":"E220 Driver","type":"module","version":"0.1.0-dev"}

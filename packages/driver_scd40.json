@@ -1,1 +1,1 @@
-[{"artifact":"0fecc91830d0c2e7519f22402ace3e194007a29587be3bdd511593ad92bd95af","imports":["driver.scd40"],"name":"driver_scd40","size":320,"title":"SCD40 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"90e4b03effcd4a2eb27566acc1f318faaf2fcc7c78f1e3d8debca15c0d346c56","imports":["driver.scd40"],"name":"driver_scd40","size":329,"title":"SCD40 Driver","type":"module","version":"0.1.0-dev"}]

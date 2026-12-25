@@ -1,1 +1,1 @@
-[{"artifact":"fd35b950d92621a06191175b7a57336b0c1b44855610db8f795d040dc9648f16","imports":["driver.qmp6988"],"name":"driver_qmp6988","size":326,"title":"QMP6988 Driver","type":"module","version":"1.0.0"}]
+[{"artifact":"b0b8c755df4c6772c3a1ec72cad32df0588fc69a7b34b0ec4bef73d1295e3ddd","imports":["driver.qmp6988"],"name":"driver_qmp6988","size":335,"title":"QMP6988 Driver","type":"module","version":"1.0.0"}]

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_unit_display":"0.1.0-dev"},"files":{"unit/glass.mpy":{"sha256":"93f0983eb51210502cf5196650e3f28a893557a487b9d2645739cdea7d9d8fc5","size":730}},"id":"unit_glass","imports":["unit.glass"],"name":"unit_glass","schema":1,"title":"Glass Unit","type":"module","version":"0.1.0-dev"}

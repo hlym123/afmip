@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/scroll.mpy":{"sha256":"3d4e54af54e4b04e7eb7c4dd521a71261fc648364359f0ad592fbcdb78c6b0be","size":1354}},"id":"unit_scroll","imports":["unit.scroll"],"name":"unit_scroll","schema":1,"title":"Scroll Unit","type":"module","version":"0.1.0-dev"}

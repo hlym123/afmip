@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/encoder.mpy":{"sha256":"3d6e7d64020c2aa86edf9c0bad8ebcdf284f9d78df5ae8db08990487de5bcd11","size":1138}},"id":"unit_encoder","imports":["unit.encoder"],"name":"unit_encoder","schema":1,"title":"Encoder Unit","type":"module","version":"0.1.0-dev"}

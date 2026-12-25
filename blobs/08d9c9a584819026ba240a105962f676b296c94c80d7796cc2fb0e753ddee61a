@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_bme688":">=1.0.0,<2.0.0"},"files":{"unit/env_pro.mpy":{"sha256":"e377456387cb3e6ef289d4278ca040a6a0183b909ee7eb9fc31a04a09d2b3028","size":1227}},"id":"unit_env_pro","imports":["unit.env_pro"],"name":"unit_env_pro","schema":1,"title":"ENV Pro Unit","type":"module","version":"1.0.0"}

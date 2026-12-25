@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/servo180.mpy":{"sha256":"8c142e1d50f1fe8d571088e28058bc731ab844783da6408f32d8ea226b8781ba","size":881}},"id":"unit_servo180","imports":["unit.servo180"],"name":"unit_servo180","schema":1,"title":"Servo180 Unit","type":"module","version":"0.1.0-dev"}

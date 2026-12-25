@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"unit_mqtt":"0.1.0-dev"},"files":{"unit/mqttpoe.mpy":{"sha256":"fc29b3f9c6380f84e25841c34469b4a36d16f461bb90953387a8c5983f413ab1","size":201}},"id":"unit_mqttpoe","imports":["unit.mqttpoe"],"name":"unit_mqttpoe","schema":1,"title":"MQTTPoE Unit","type":"module","version":"0.1.0-dev"}

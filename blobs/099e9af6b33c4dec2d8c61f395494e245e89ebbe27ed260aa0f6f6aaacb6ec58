@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"unit_servo180":"0.1.0-dev"},"files":{"unit/servo360.mpy":{"sha256":"c982461dee90ffde59fb18afc45b0b14b93f540e2ca94727c5b07fd06b6e12bf","size":616}},"id":"unit_servo360","imports":["unit.servo360"],"name":"unit_servo360","schema":1,"title":"Servo360 Unit","type":"module","version":"0.1.0-dev"}

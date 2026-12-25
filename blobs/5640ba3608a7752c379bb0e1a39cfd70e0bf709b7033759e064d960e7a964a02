@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_button_input":"0.1.0-dev"},"files":{"unit/limit.mpy":{"sha256":"0280f3f8dccc2402ff74d06e0fb0d559f748e217cb5d53543d93dd03f7c5ae82","size":627}},"id":"unit_limit","imports":["unit.limit"],"name":"unit_limit","schema":1,"title":"Limit Unit","type":"module","version":"0.1.0-dev"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/angle.mpy":{"sha256":"a7891e3e4f27503a5350f48820a75bddb73c6b6dbe5f1e2c2f7dd77f8b6d0ecc","size":401}},"id":"unit_angle","imports":["unit.angle"],"name":"unit_angle","schema":1,"title":"Angle Unit","type":"module","version":"0.1.0-dev"}

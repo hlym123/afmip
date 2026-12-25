@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_haptic":"0.1.0-dev"},"files":{"unit/buzzer.mpy":{"sha256":"95756b21fb60b0fad50e5808c1f79474b62b0d22596e66f36984ec1cc5a60395","size":227}},"id":"unit_buzzer","imports":["unit.buzzer"],"name":"unit_buzzer","schema":1,"title":"Buzzer Unit","type":"module","version":"0.1.0-dev"}

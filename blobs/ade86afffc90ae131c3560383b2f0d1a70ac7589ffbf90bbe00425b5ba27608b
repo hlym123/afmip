@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/angle8.mpy":{"sha256":"d1493cd47ff91b667252c27838605a9c55600b1ac3554d33cdca711ce9d989e4","size":1764}},"id":"unit_angle8","imports":["unit.angle8"],"name":"unit_angle8","schema":1,"title":"Angle8 Unit","type":"module","version":"0.1.0-dev"}

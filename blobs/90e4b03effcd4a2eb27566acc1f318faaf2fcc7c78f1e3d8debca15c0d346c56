@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"driver","files":{"driver/scd40.mpy":{"sha256":"3a6861752696edc7f1789c075a5b011f4f554f8448da0700ffe935a195a2656b","size":2823}},"id":"driver_scd40","imports":["driver.scd40"],"name":"driver_scd40","schema":1,"title":"SCD40 Driver","type":"module","version":"0.1.0-dev"}

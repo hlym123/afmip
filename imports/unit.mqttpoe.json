@@ -1,1 +1,1 @@
-[{"artifact":"5db1e7e6908aa4e51b515cc688d173809988bd452e869baa65715e43536fb14a","imports":["unit.mqttpoe"],"name":"unit_mqttpoe","size":358,"title":"MQTTPoE Unit","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"1db3064487b6b2a4548096476e757a6d3a615aae8524786ccac83495b0da7112","imports":["unit.mqttpoe"],"name":"unit_mqttpoe","size":367,"title":"MQTTPoE Unit","type":"module","version":"0.1.0-dev"}]

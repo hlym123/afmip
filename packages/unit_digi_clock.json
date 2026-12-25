@@ -1,1 +1,1 @@
-[{"artifact":"45545ce7ad1e8ec2971d1461e8bd0190150e9c6fb115c07cb8eb87a8df6ff564","imports":["unit.digi_clock"],"name":"unit_digi_clock","size":332,"title":"DigiClock Unit","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"63b9400d486ea5c93cc8253c716bd36cb778ab5012a72c585f74251b800b89ec","imports":["unit.digi_clock"],"name":"unit_digi_clock","size":341,"title":"DigiClock Unit","type":"module","version":"0.1.0-dev"}]

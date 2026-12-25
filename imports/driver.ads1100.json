@@ -1,1 +1,1 @@
-[{"artifact":"bdd0e6dafd9fe403c59596012cce69533d1270a576c4b91ff006b48fb606c139","imports":["driver.ads1100"],"name":"driver_ads1100","size":330,"title":"ADS1100 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"1fa9275f4d7f482b16a6bc030523a7af0f82d6b768586cadc6393d1013858b50","imports":["driver.ads1100"],"name":"driver_ads1100","size":339,"title":"ADS1100 Driver","type":"module","version":"0.1.0-dev"}]

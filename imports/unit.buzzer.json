@@ -1,1 +1,1 @@
-[{"artifact":"fc283fb220fe6b940e600cadc0f1cbc5a0cac8f7254f91ce03ed53ddd9182097","imports":["unit.buzzer"],"name":"unit_buzzer","size":357,"title":"Buzzer Unit","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"691d61e5eb1b60969ac5a5d195d6bbcfd3362c925d9d58d5112463bd8bcf26f4","imports":["unit.buzzer"],"name":"unit_buzzer","size":366,"title":"Buzzer Unit","type":"module","version":"0.1.0-dev"}]

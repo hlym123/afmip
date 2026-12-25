@@ -1,1 +1,1 @@
-[{"artifact":"1e8e047988535fcb82cef61e8e027ea5affced53cee8bd563291f444694bde07","imports":["driver.dht12"],"name":"driver_dht12","size":443,"title":"DHT12 Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"5ccc368f3583224f4956cfc4bbe8f295c43986ea2c65b946fb6aa87e667acaec","imports":["driver.dht12"],"name":"driver_dht12","size":452,"title":"DHT12 Driver","type":"module","version":"0.1.0-dev"}]

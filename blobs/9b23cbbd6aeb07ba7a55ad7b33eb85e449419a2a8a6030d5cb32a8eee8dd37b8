@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/rs485.mpy":{"sha256":"b45a9a1c7fef8763a636270e5c712b30de06269177420025c71f78f06caed700","size":909}},"id":"unit_rs485","imports":["unit.rs485"],"name":"unit_rs485","schema":1,"title":"RS485 Unit","type":"module","version":"0.1.0-dev"}

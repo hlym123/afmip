@@ -1,1 +1,1 @@
-[{"artifact":"3468f84fd399d012b5a4fdadf4fac204bbd237cc1f1d66eefe1e09094a2d6161","imports":["unit.servos8_v2"],"name":"unit_servos8_v2","size":332,"title":"Servos8V2 Unit","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"fcae64a85b1c1150187410d8ec70e374ee76f8435467535b6117bb755fdb32d6","imports":["unit.servos8_v2"],"name":"unit_servos8_v2","size":341,"title":"Servos8V2 Unit","type":"module","version":"0.1.0-dev"}]

@@ -1,1 +1,1 @@
-[{"artifact":"d481040498315b3a64a3efbeda7bd1c7b47bca024e4958226f5f84339f4fe034","imports":["driver.ads1115_meter"],"name":"driver_ads1115_meter","size":360,"title":"ADS1115 METER Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"1ed3b40aca82a963f52743f2e2adf614a9e9d9bd6297faffeaabc9c2c51c9d54","imports":["driver.ads1115_meter"],"name":"driver_ads1115_meter","size":369,"title":"ADS1115 METER Driver","type":"module","version":"0.1.0-dev"}]

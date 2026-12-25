@@ -1,1 +1,1 @@
-[{"artifact":"9ced91dae706761e95948f2125126531599cb25c81eb10804bd69197c259b851","imports":["driver.fpc1020a"],"name":"driver_fpc1020a","size":576,"title":"FPC1020A Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"491cebc9ab639f4e66d4dc2e64ed689e6af7a1231cfaa29c197ed60f37a24223","imports":["driver.fpc1020a"],"name":"driver_fpc1020a","size":585,"title":"FPC1020A Driver","type":"module","version":"0.1.0-dev"}]

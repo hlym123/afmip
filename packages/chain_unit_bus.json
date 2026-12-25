@@ -1,1 +1,1 @@
-[{"artifact":"aaad2ee6d8fe919254ad50839b41269d068af1b30d475f49bbdcf32eb6082f0f","imports":["chain.unit_bus"],"name":"chain_unit_bus","size":436,"title":"Unit ChainBus","type":"module","version":"0.1.3"}]
+[{"artifact":"c506f553f8847d933a98429428edb8dcabfa95963d5fa22d332dfae33a61385b","imports":["chain.unit_bus"],"name":"chain_unit_bus","size":445,"title":"Unit ChainBus","type":"module","version":"0.1.3"}]

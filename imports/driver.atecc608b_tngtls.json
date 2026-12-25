@@ -1,1 +1,1 @@
-[{"artifact":"84a9abff88a29b158124e0eb8c53860b45be0c474a03f2c929225578df5b44bf","imports":["driver.atecc608b_tngtls"],"name":"driver_atecc608b_tngtls","size":775,"title":"ATECC608B TNGTLS Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"fb43175c4fdc9fa8aa348db31cba9be34764f71015259f753bbb93474a61f973","imports":["driver.atecc608b_tngtls"],"name":"driver_atecc608b_tngtls","size":784,"title":"ATECC608B TNGTLS Driver","type":"module","version":"0.1.0-dev"}]

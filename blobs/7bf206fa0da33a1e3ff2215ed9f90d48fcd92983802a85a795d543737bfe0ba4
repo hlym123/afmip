@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/laser_rx.mpy":{"sha256":"4b52a6d172208304e4412e42f794ac745c467676ecfb7161365caa0f51160133","size":713}},"id":"unit_laser_rx","imports":["unit.laser_rx"],"name":"unit_laser_rx","schema":1,"title":"LaserRX Unit","type":"module","version":"0.1.0-dev"}

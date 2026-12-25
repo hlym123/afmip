@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/relay.mpy":{"sha256":"a553cb30ae419600f311168c3f7436852d33115564b7d6005dfc951ab6a4d85d","size":425}},"id":"unit_relay","imports":["unit.relay"],"name":"unit_relay","schema":1,"title":"Relay Unit","type":"module","version":"0.1.0-dev"}

@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","dependencies":{"driver_neopixel":"0.1.0-dev"},"files":{"unit/fader.mpy":{"sha256":"a8dafe8d4db0b2761ae491f04911dfaa67210b276b483eb86b36267e1ce0af7c","size":2881}},"id":"unit_fader","imports":["unit.fader"],"name":"unit_fader","schema":1,"title":"Fader Unit","type":"module","version":"0.1.0-dev"}

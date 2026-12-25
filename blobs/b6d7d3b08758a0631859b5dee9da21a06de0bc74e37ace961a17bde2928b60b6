@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/servos8.mpy":{"sha256":"203047b1b7033621c4cf58462a700c33f959daff3084cffcfbf193f64fc02a27","size":2191}},"id":"unit_servos8","imports":["unit.servos8"],"name":"unit_servos8","schema":1,"title":"Servos8 Unit","type":"module","version":"0.1.0-dev"}

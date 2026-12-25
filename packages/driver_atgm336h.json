@@ -1,1 +1,1 @@
-[{"artifact":"e122f1a1e8b5afaa657fcee44eabcee3af1132914bea05e8c2b41da4dbe0bc6f","imports":["driver.atgm336h"],"name":"driver_atgm336h","size":386,"title":"ATGM336H Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"b41c69e5f2f5e4daf6b7fcf76ab96423b08899847a7dd66819bef6c7743c4098","imports":["driver.atgm336h"],"name":"driver_atgm336h","size":395,"title":"ATGM336H Driver","type":"module","version":"0.1.0-dev"}]

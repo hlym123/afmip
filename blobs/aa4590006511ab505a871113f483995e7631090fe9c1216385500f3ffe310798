@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/earth.mpy":{"sha256":"e7cd9de03396bb707a07be5a50d90e4741b63df3b97ba7f62444b6d8783c013c","size":848}},"id":"unit_earth","imports":["unit.earth"],"name":"unit_earth","schema":1,"title":"Earth Unit","type":"module","version":"0.1.0-dev"}

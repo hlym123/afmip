@@ -1,0 +1,1 @@
+{"aiflow_min":"0.1.0","board_ids":[26,30,31,32],"category":"unit","files":{"unit/extencoder.mpy":{"sha256":"0da4108e6de590bef44b95ffe754c708ae875c8798d9a28e455d0255b850b90b","size":1847}},"id":"unit_extencoder","imports":["unit.extencoder"],"name":"unit_extencoder","schema":1,"title":"ExtEncoder Unit","type":"module","version":"0.1.0-dev"}

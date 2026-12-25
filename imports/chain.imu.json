@@ -1,1 +1,1 @@
-[{"artifact":"e09ff3d1a87772f954e228df6cbb343b6075964164f2f6dbd67d50fc43d967cb","imports":["chain.imu"],"name":"chain_imu","size":402,"title":"Chain IMU","type":"module","version":"0.1.3"}]
+[{"artifact":"4d767082a19a2909bd67565f6aee153f9729484cfa8587ae03c7f5dc1a5ed9cf","imports":["chain.imu"],"name":"chain_imu","size":411,"title":"Chain IMU","type":"module","version":"0.1.3"}]
