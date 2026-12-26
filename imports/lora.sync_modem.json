@@ -1,1 +1,1 @@
-[{"artifact":"27e58be902c66d1b7ae01fa8c14a2cf55f5226a570c30c7f221cb5bf50f72235","imports":["lora","lora.modem","lora.sync_modem","lora.sx126x"],"name":"driver_lora","size":788,"title":"LoRa SX126x Driver","type":"module","version":"1.0.0"}]
+[{"artifact":"544cbb0edab4a305a626ae73f3e853181e9468f43f586c7ead8a54191ae2ed96","imports":["lora","lora.modem","lora.sync_modem","lora.sx126x"],"name":"driver_lora","size":852,"title":"LoRa SX126x Driver","type":"module","version":"1.0.0"}]

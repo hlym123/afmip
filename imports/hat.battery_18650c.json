@@ -1,1 +1,1 @@
-[{"artifact":"a9dc96fb8d17b995b146bfcde6279293e6cf63d66732d570fb045b3cc94557b8","imports":["hat.battery_18650c"],"name":"hat_battery_18650c","size":517,"title":"18650C v1.1 Hat","type":"module","version":"0.1.1-dev"}]
+[{"artifact":"9a768b8a8eee93761d4b3ce1e1be3cfecd735e541d3e43d417e19ab5da45fbaf","imports":["hat.battery_18650c"],"name":"hat_battery_18650c","size":520,"title":"18650C v1.1 Hat","type":"module","version":"0.1.1-dev"}]

@@ -1,1 +1,1 @@
-[{"artifact":"408ae40a0daf32e99d0eb4bde523e3118758d10750436ff650992d9ce3a30db9","imports":["driver.pcm_output"],"name":"driver_pcm_output","size":467,"title":"PCM OUTPUT Driver","type":"module","version":"0.1.0-dev"}]
+[{"artifact":"0603be2283e01ba45a367bfd3d1bf13371cf168c62caddb25359e353f7e4c845","imports":["driver.pcm_output"],"name":"driver_pcm_output","size":470,"title":"PCM OUTPUT Driver","type":"module","version":"0.1.0-dev"}]

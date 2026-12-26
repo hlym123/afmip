@@ -1,1 +1,1 @@
-[{"artifact":"1a4bdde1a456ac85334c9c57b82c5a8fc447f62a7ebd70d563aa0260df2a0f3f","imports":["hat.rs485"],"name":"hat_rs485","size":420,"title":"RS485 Hat","type":"module","version":"0.1.1-dev"}]
+[{"artifact":"c06ba154f6802b347367b82ae605c3c3297fbc4ef4a634a6c13621b4321136b9","imports":["hat.rs485"],"name":"hat_rs485","size":423,"title":"RS485 Hat","type":"module","version":"0.1.1-dev"}]
